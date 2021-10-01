@@ -36,5 +36,11 @@ Returns the payout based on the # of matches and the wager.  It assumes that the
 ![Image 1](https://github.com/ldkvd/CS101L/blob/main/Assignment_4/Screenshots/4code1.png)
 ![Image 2](https://github.com/ldkvd/CS101L/blob/main/Assignment_4/Screenshots/4code2.png)
 ![Image 3](https://github.com/ldkvd/CS101L/blob/main/Assignment_4/Screenshots/4code3.png)
-![Iamge 4](https://github.com/ldkvd/CS101L/blob/main/Assignment_4/Screenshots/4code4.png)
-![Iamge 5](https://github.com/ldkvd/CS101L/blob/main/Assignment_4/Screenshots/4output.png)
+![Image 4](https://github.com/ldkvd/CS101L/blob/main/Assignment_4/Screenshots/4code4.png)
+![Image 5](https://github.com/ldkvd/CS101L/blob/main/Assignment_4/Screenshots/4output.png)
+
+In this code, multiple functions are defined and called. Functions allow for the same piece of code to run multiple times. It reduces clutters, complexity, and duplication of codes. It breaks down a large program into smaller, easy-to-manage components. Especially in a situation like this stimulation of a slot machine where we use similar codes to output multiple reels, calculate the wagers, asks for user input, etc. for each spin and game, we can minimize redundancy. We can call one statement (the function), rather than writing the same code over and over for each spin/game.  
+
+The function play_again() will ask the user if they want to play again. It will run through the if statements and return the respective result. The function get_wager(bank) will ask the user how many chips they want to wager and return the value. The function get_slot_results() will generate and return three random integers with values between and including 1 and 10. The function get_matches(reela, reelb, reelc) will enter the if-else statements to compare the three random reels for matches and return their respective value. The function get_bank() will as the user how many chips they want to start the game with. The function get_payout(wager, matches) will calculate and return the payout based on the number of matches and the amount of the wager.
+
+In the main program, an outer while loop is called with other statements are nested inside of it. When while playing is true, all the different functions are called to perform the different actions and return the different values. A 'i' variable used is to iterate and count the number of spins it takes to lose all the money. 
