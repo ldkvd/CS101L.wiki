@@ -1,6 +1,6 @@
 **Welcome to the CS101L Wiki!**
 
-**Fuel Economy **
+**Fuel Economy**
 
 In this lab, we’ll write a program to read through a file containing information about fuel economy and output the results to a file above a threshold that the user gives.  If the user wants to see all vehicles with a combined mpg greater than 50, then your program will output that information to the file of their choosing.  The information is tab-delimited.  When you read a line from the file, the values are separated by the tab character \t.  There are many ways to split this string data.
 
@@ -10,10 +10,17 @@ When writing out to the output file, you should output the Year, Make, and Model
 
 Answer:
 ![Code1](https://github.com/ldkvd/CS101L/blob/main/Assignment_7/Screenshots/7code1.png)
+The image above is the source code part 1/3.
+
 ![Code2](https://github.com/ldkvd/CS101L/blob/main/Assignment_7/Screenshots/7code2.png)
+The image above is the source code part 2/3.
+
 ![Code3](https://github.com/ldkvd/CS101L/blob/main/Assignment_7/Screenshots/7code3.png)
+The image above is the source code part 3/3
+
 ![Output1](https://github.com/ldkvd/CS101L/blob/main/Assignment_7/Screenshots/7output1.png)
 This image above provides an output in which the values could not be converted. NOTE: On the assignment, input an output file of 'out*.txt' should return an IO Error. However, on MAC OS, symbols like an asterisk (*) is allowed in file name. So, I do not have an output for that.  
+
 ![Output2](https://github.com/ldkvd/CS101L/blob/main/Assignment_7/Screenshots/7output2.png)
 This image above provides an output in which the values are outputted into the new file. 
 
