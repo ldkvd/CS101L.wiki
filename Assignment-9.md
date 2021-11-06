@@ -8,11 +8,17 @@ You can open the CSV files in excel to view them as rows and columns, but make s
 
 Your program should only be in the if __name__ == “__main__” section.  Otherwise, the unit tests will fail. The program should ask the user for the file, use a try-except so if the read_in_file function throws an error you can loop and ask for a filename again.  It should then output the month that has the highest crime rate.  The offense that occurs the most, and then asks for an offense and output a formatted report of the zip code and how many times that offense occurs in that zip code.  It should use the dictionaries created from the functions already given. 
 
+Answers:
 ![code1](https://github.com/ldkvd/CS101L/blob/main/Assignment_9/Screenshots/9code1.png)
+The image above is the source code part 1/4.
 ![code2](https://github.com/ldkvd/CS101L/blob/main/Assignment_9/Screenshots/9code2.png)
+The image above is the source code part 2/4.
 ![code3](https://github.com/ldkvd/CS101L/blob/main/Assignment_9/Screenshots/9code3.png)
+The image above is the source code part 3/4.
 ![code4](https://github.com/ldkvd/CS101L/blob/main/Assignment_9/Screenshots/9code4.png)
+The image above is the source code part 4/4.
 ![output1](https://github.com/ldkvd/CS101L/blob/main/Assignment_9/Screenshots/9output1.png)
+The image above is the output. 
 
 In this code, multiple functions are defined and called. Functions allow for the same piece of code to run multiple times. It reduces clutters, complexity, and duplication of codes. It breaks down a large program into smaller, easy-to-manage components. We can call one statement (the function), rather than writing the same code over and over for each time we want to add, remove, clear a list, etc. Within some of the functions, try and except blocks are used to account for possible errors. 
 
