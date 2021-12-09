@@ -2,7 +2,9 @@
 
 **Unit Testing**
 
-Automated testing is an important skill for developers.  You can easily run a multitude of tests to make sure your functions and classes work as intended.  As you add functionality it will give you the peace of mind to know you haven’t broken anything.
+Automated testing is an important skill for developers. You can easily run a multitude of tests to make sure your functions and classes work as intended.  As you add functionality it will give you the peace of mind to know you haven’t broken anything.
+
+Create a new python program, called Grades.py2. Create a function called total that takes a parameter called values that is a list of numbers and returns a float value, which is the total of all the numbers in the list that is passed. Create another python program that we’ll use to test our function with different values.   Put it in the same directory and name it Assignment15_Grades.py. Import unittest and Grades as the top, and add the rest of the following code.
 
 Answers: 
 ![GradesCode1](https://github.com/ldkvd/CS101L/blob/main/Assignment_13/Screenshots/13GradesCode1.png)
